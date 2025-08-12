@@ -1,9 +1,11 @@
-# Firebase configuration (DO NOT upload to GitHub)
-firebase-config.js
-
-# Optional: Other sensitive files
+# Environment files
 .env
 .env.local
+firebase-config.local.js
+
+# Build output
+dist/
+node_modules/
 
 # IDE files
 .vscode/
